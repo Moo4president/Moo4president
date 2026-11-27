@@ -3,15 +3,13 @@
 <img align="right" alt="coding" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="300">
 
 
-- 🔭 I’m currently working as a **Application Security Engineer Intern**
-
-- 🌱 I’m currently learning **AppSec tools, workflows, and automation across modern dev stacks**
-
-- 💬 Ask me about **Projects and Automation**
-
-- 📫 How to reach me: **munirmedia22@gmail.com**
-
-- ⚡ Fun fact: **I treat securing apps like guarding the best player on the floor; no easy buckets!!**
+<ul>
+  <li>🔭 I’m currently working as a <b>Application Security Engineer Intern</b></li>
+  <li>🌱 I’m currently learning <b>AppSec tools, workflows, and automation across modern dev stacks</b></li>
+  <li>💬 Ask me about <b>Projects and Automation</b></li>
+  <li>📫 How to reach me: <b>munirmedia22@gmail.com</b></li>
+  <li>⚡ Fun fact: <b>I treat securing apps like guarding the best player on the floor;<br>No easy buckets!!🏀</b></li>
+</ul>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
